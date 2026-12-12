@@ -1,0 +1,7 @@
+synthetic_id,group,survey_pct,lower_pct,upper_pct,registration_rate,classification_fixture
+01-801,A,20,18,23,3,high_high
+01-802,A,20,17,22,2,high_high
+02-803,B,30,26,34,1,high_low
+02-804,B,10,8,13,1,low_low
+03-805,C,15,11,18,0,low_low
+03-806,C,25,21,28,,missing

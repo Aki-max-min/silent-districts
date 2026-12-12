@@ -1,0 +1,31 @@
+research_title: "Silent Districts: An Uncertainty-Aware Spatial Analysis of Survey–Police Violence Discordance Across Indian Districts"
+random_seed: 42
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+  crosswalk: data/crosswalk
+  day1: private_outputs/day1
+acquisition:
+  connect_timeout_seconds: 12
+  read_timeout_seconds: 30
+  retries: 2
+  max_bytes: 157286400
+  user_agent: "SilentDistricts/1.0 (academic reproducibility)"
+outputs:
+  manifest: download_manifest.json
+  profiles: dataset_profiles.json
+  summary: dataset_summary.csv
+  inspection_report: inspection_report.md
+candidate_design:
+  survey_sources: [NFHS-4 published small-area estimates, NFHS-5 state domestic violence module]
+  survey_periods: ["2015–2016", "2019–2021"]
+  historical_police_years: [2014, 2015, 2016]
+  contemporary_police_years: [2017, 2018, 2019, 2020, 2021, 2022]
+  police_categories: ["Cruelty by husband or his relatives (IPC Section 498A)"]
+  denominators: [Census 2011 female count for sensitivity, validated district female projection if found]
+  candidate_geography_years: [2011, 2017]
+  approved_geography_year: null
+  approved_pathway: null
+  pending: [survey outcome, police period, geographic crosswalk, female exposure, discordance definition, redistribution rights]

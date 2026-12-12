@@ -1,0 +1,545 @@
+# Source metadata and ordered download candidates. JSON syntax is valid YAML.
+{
+  "sources": [
+    {
+      "id": "nfhs5_districts_flagged_transcription",
+      "title": "Consolidated NFHS-5 district factsheet transcription with flags",
+      "publisher": "jvargh7 and contributors",
+      "landing": "https://github.com/jvargh7/nfhs5_factsheets/tree/main/data%20for%20analysis",
+      "category": "nfhs",
+      "filename": "nfhs5_districts_flagged.csv",
+      "format": "csv",
+      "urls": [
+        "https://raw.githubusercontent.com/jvargh7/nfhs5_factsheets/main/data%20for%20analysis/districts.csv"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "India, consolidated publisher factsheet transcription",
+      "units": "Indicator-specific percentages, counts and source reliability flags"
+    },
+    {
+      "id": "census2011_boundaries_shp",
+      "title": "DataMeet 2011 Census districts SHP",
+      "publisher": "DataMeet",
+      "landing": "https://github.com/datameet/maps/tree/master/Districts/Census_2011",
+      "category": "boundaries",
+      "filename": "2011_Dist.shp",
+      "format": "shp",
+      "urls": [
+        "https://raw.githubusercontent.com/datameet/maps/master/Districts/Census_2011/2011_Dist.shp"
+      ],
+      "years": [
+        2011
+      ],
+      "coverage": "India, candidate 2011 Census district limits",
+      "units": "Geographic polygons with Census codes"
+    },
+    {
+      "id": "census2011_boundaries_dbf",
+      "title": "DataMeet 2011 Census districts DBF",
+      "publisher": "DataMeet",
+      "landing": "https://github.com/datameet/maps/tree/master/Districts/Census_2011",
+      "category": "boundaries",
+      "filename": "2011_Dist.dbf",
+      "format": "dbf",
+      "urls": [
+        "https://raw.githubusercontent.com/datameet/maps/master/Districts/Census_2011/2011_Dist.dbf"
+      ],
+      "years": [
+        2011
+      ],
+      "coverage": "India, candidate 2011 Census district limits",
+      "units": "Shapefile component"
+    },
+    {
+      "id": "census2011_boundaries_shx",
+      "title": "DataMeet 2011 Census districts SHX",
+      "publisher": "DataMeet",
+      "landing": "https://github.com/datameet/maps/tree/master/Districts/Census_2011",
+      "category": "boundaries",
+      "filename": "2011_Dist.shx",
+      "format": "shx",
+      "urls": [
+        "https://raw.githubusercontent.com/datameet/maps/master/Districts/Census_2011/2011_Dist.shx"
+      ],
+      "years": [
+        2011
+      ],
+      "coverage": "India, candidate 2011 Census district limits",
+      "units": "Shapefile component"
+    },
+    {
+      "id": "census2011_boundaries_prj",
+      "title": "DataMeet 2011 Census districts PRJ",
+      "publisher": "DataMeet",
+      "landing": "https://github.com/datameet/maps/tree/master/Districts/Census_2011",
+      "category": "boundaries",
+      "filename": "2011_Dist.prj",
+      "format": "prj",
+      "urls": [
+        "https://raw.githubusercontent.com/datameet/maps/master/Districts/Census_2011/2011_Dist.prj"
+      ],
+      "years": [
+        2011
+      ],
+      "coverage": "India, candidate 2011 Census district limits",
+      "units": "Shapefile component"
+    },
+    {
+      "id": "nfhs4_ipv_supplement_package",
+      "title": "Europe PMC supplement package for Srivastava et al. (2023)",
+      "publisher": "Europe PMC",
+      "landing": "https://europepmc.org/articles/PMC10522783",
+      "category": "literature",
+      "filename": "srivastava_2023_supplements.zip",
+      "format": "zip",
+      "urls": [
+        "https://www.ebi.ac.uk/EuropePMC/webservices/rest/PMC10522783/supplementaryFiles"
+      ],
+      "years": [
+        2015,
+        2016
+      ],
+      "coverage": "Supplementary records for the 2011 Census district study",
+      "units": "Document package",
+      "manual": "Use the supplementary PDF in the article’s browser view if this package is unavailable."
+    },
+    {
+      "id": "ncrb_2014",
+      "title": "Crime in India 2014 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table.html?year=2014",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2014.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/5District-wise-Crimes-committed-against-Women_2014.xlsx"
+      ],
+      "years": [2014],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered cases",
+      "manual": "Download District-wise Crimes committed against Women_2014 under District Wise Reports."
+    },
+    {
+      "id": "ncrb_2016",
+      "title": "Crime in India 2016 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?category=District+Wise+Reports&year=2016",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2016.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/District-wise-Crimes-committed-against-Women_2016.xlsx"
+      ],
+      "years": [2016],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered cases",
+      "manual": "Download District-wise Crimes committed against Women_2016 under District Wise Reports."
+    },
+    {
+      "id": "ncrb_2015",
+      "title": "Crime in India 2015 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2015",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2015.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/5-District-wise-Crimes-committed-against-Women_2015.xlsx",
+        "https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/5-District-wise-Crimes-committed-against-Women_2015.xlsx"
+      ],
+      "years": [
+        2015
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2015 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "ncrb_2017",
+      "title": "Crime in India 2017 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2017",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2017.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/District-wise-Crime-against-Women%20-%202017.xlsx",
+        "https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/District-wise-Crime-against-Women%20-%202017.xlsx"
+      ],
+      "years": [
+        2017
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2017 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "ncrb_2018",
+      "title": "Crime in India 2018 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2018",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2018.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/3-District-wise-Crime-against-Women%20-%202018.xlsx",
+        "https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/3-District-wise-Crime-against-Women%20-%202018.xlsx"
+      ],
+      "years": [
+        2018
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2018 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "ncrb_2019",
+      "title": "Crime in India 2019 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2019",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2019.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/3-District-wise-Crime-against-Women%20-%202019.xlsx",
+        "https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/3-District-wise-Crime-against-Women%20-%202019.xlsx"
+      ],
+      "years": [
+        2019
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2019 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "ncrb_2020",
+      "title": "Crime in India 2020 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2020",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2020.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/Districtwise-Crime-against-Women_2020.xlsx",
+        "https://www.ncrb.gov.in/uploads/2022/July/11/custom/crime-in-india/Districtwise-Crime-against-Women_2020.xlsx"
+      ],
+      "years": [
+        2020
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2020 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "ncrb_2021",
+      "title": "Crime in India 2021 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2021",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2021.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/post/16730066503DistrictwiseCrimeagainstWomen2021.xlsx",
+        "https://www.ncrb.gov.in/uploads/nationalcrimerecordsbureau/post/16730066503DistrictwiseCrimeagainstWomen2021.xlsx"
+      ],
+      "years": [
+        2021
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2021 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "ncrb_2022",
+      "title": "Crime in India 2022 district-wise crimes against women",
+      "publisher": "National Crime Records Bureau",
+      "landing": "https://www.ncrb.mha.gov.in/crime-in-india-additional-table?year=2022",
+      "category": "ncrb",
+      "filename": "ncrb_crimes_against_women_2022.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://www.ncrb.mha.gov.in/uploads/files/3-DistrictwiseCrimeagainstWomen20221.xlsx",
+        "https://www.ncrb.gov.in/uploads/files/3-DistrictwiseCrimeagainstWomen20221.xlsx"
+      ],
+      "years": [
+        2022
+      ],
+      "coverage": "India, reporting police jurisdictions and aggregate rows",
+      "units": "Registered case counts; verify head-specific notes",
+      "manual": "Open the 2022 Additional Tables page, find District Wise Reports, and save the crimes against women workbook under the configured filename."
+    },
+    {
+      "id": "nfhs5_report",
+      "title": "NFHS-5 national report",
+      "publisher": "IIPS and ICF for MoHFW",
+      "landing": "https://www.nfhsiips.in/nfhsuser/nfhs5.php",
+      "category": "nfhs",
+      "filename": "FR375.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://dhsprogram.com/pubs/pdf/FR375/FR375.pdf"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "India and states/UTs; selected district indicators",
+      "units": "Report, percentages and weighted counts"
+    },
+    {
+      "id": "nfhs5_methods",
+      "title": "NFHS-5 Volume II sampling, weights and questionnaires",
+      "publisher": "IIPS and ICF for MoHFW",
+      "landing": "https://www.nfhsiips.in/nfhsuser/nfhs5.php",
+      "category": "nfhs",
+      "filename": "FR375_II.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://dhsprogram.com/pubs/pdf/FR375/FR375_II.pdf"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "India, state and district sampling design",
+      "units": "Survey documentation"
+    },
+    {
+      "id": "nfhs5_states_i",
+      "title": "NFHS-5 Phase I state factsheets",
+      "publisher": "IIPS and ICF for MoHFW",
+      "landing": "https://www.nfhsiips.in/nfhsuser/publication.php",
+      "category": "nfhs",
+      "filename": "nfhs5_state_factsheets_phase_i.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://preview.dhsprogram.com/pubs/pdf/OF43/NFHS-5_India_and_State_Factsheet_Compendium_Phase-I.pdf"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "State/UT factsheets by survey phase",
+      "units": "Indicator-specific, mainly percentages"
+    },
+    {
+      "id": "nfhs5_states_ii",
+      "title": "NFHS-5 Phase II state factsheets",
+      "publisher": "IIPS and ICF for MoHFW",
+      "landing": "https://www.nfhsiips.in/nfhsuser/publication.php",
+      "category": "nfhs",
+      "filename": "nfhs5_state_factsheets_phase_ii.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://dhsprogram.com/pubs/pdf/OF43/NFHS-5_India_and_State_Factsheet_Compendium_Phase-II.pdf",
+        "https://www.mohfw.gov.in/sites/default/files/NFHS-5_Phase-II_0.pdf"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "State/UT factsheets by survey phase",
+      "units": "Indicator-specific, mainly percentages"
+    },
+    {
+      "id": "nfhs5_district_ogd",
+      "title": "NFHS-5 provisional district factsheets data",
+      "publisher": "IIPS and ICF for MoHFW",
+      "landing": "https://www.data.gov.in/resource/india-districts-factsheets-national-family-health-survey-nfhs-5-2019-2021-provisional",
+      "category": "nfhs",
+      "filename": "nfhs5_districts_ogd.xls",
+      "format": "xls",
+      "urls": ["https://data.gov.in/files/ogdpv2dms/s3fs-public/datafile/NFHS_5_India_Districts_Factsheet_Data.xls"],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "India survey districts; check each resource’s coverage",
+      "units": "Indicator-specific",
+      "manual": "Download the publisher's nationwide legacy Excel workbook. Register any separately downloaded CSV with its own file format. IIPS Publications also offers district PDFs by round and district."
+    },
+    {
+      "id": "nfhs5_state_ogd",
+      "title": "NFHS-5 all-India and state/UT factsheets workbook",
+      "publisher": "IIPS and ICF for MoHFW",
+      "landing": "https://www.data.gov.in/resource/all-india-and-stateut-wise-factsheets-national-family-health-survey-nfhs-5-2019-2021",
+      "category": "nfhs",
+      "filename": "nfhs5_states_ogd.xls",
+      "format": "xls",
+      "urls": ["https://data.gov.in/files/ogdpv2dms/s3fs-public/datafile/NFHS_5_Factsheets_Data.xls"],
+      "years": [2019, 2020, 2021],
+      "coverage": "India and states/UTs, total, urban and rural estimates",
+      "units": "Indicator-specific",
+      "manual": "Use the publisher workbook download on the state/UT OGD resource page."
+    },
+    {
+      "id": "nfhs5_districts_transcription",
+      "title": "NFHS-5 factsheet districts transcription",
+      "publisher": "Pratap Vardhan and Bhanu K",
+      "landing": "https://github.com/pratapvardhan/NFHS-5",
+      "category": "nfhs",
+      "filename": "NFHS-5-Districts.csv",
+      "format": "csv",
+      "urls": [
+        "https://raw.githubusercontent.com/pratapvardhan/NFHS-5/master/NFHS-5-Districts.csv"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "Partial survey district coverage",
+      "units": "Indicator-specific"
+    },
+    {
+      "id": "nfhs5_states_transcription",
+      "title": "NFHS-5 factsheet states transcription",
+      "publisher": "Pratap Vardhan and Bhanu K",
+      "landing": "https://github.com/pratapvardhan/NFHS-5",
+      "category": "nfhs",
+      "filename": "NFHS-5-States.csv",
+      "format": "csv",
+      "urls": [
+        "https://raw.githubusercontent.com/pratapvardhan/NFHS-5/master/NFHS-5-States.csv"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coverage": "State/UT factsheets, with residence strata",
+      "units": "Indicator-specific"
+    },
+    {
+      "id": "nfhs4_ipv",
+      "title": "Published district NFHS-4 small-area IPV estimates",
+      "publisher": "IIPS / Srivastava et al.",
+      "landing": "https://www.iipsindia.ac.in/node/8398",
+      "category": "literature",
+      "filename": "District_level_estimates_of_IPV_in_India_2015-16.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://www.iipsindia.ac.in/sites/default/files/District_level_estimates_of_IPV_in_India_2015-16.pdf"
+      ],
+      "years": [
+        2015,
+        2016
+      ],
+      "coverage": "India, 2011 Census districts",
+      "units": "Percent and 95% confidence bounds"
+    },
+    {
+      "id": "nfhs4_ipv_appendix",
+      "title": "Supplementary appendix for Srivastava et al. (2023)",
+      "publisher": "The Lancet Global Health, archived by PubMed Central",
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10522783/#appsec1",
+      "category": "literature",
+      "filename": "srivastava_2023_appendix.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://ars.els-cdn.com/content/image/1-s2.0-S2214109X23003777-mmc1.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/10522783/bin/mmc1.pdf"
+      ],
+      "years": [2015, 2016],
+      "coverage": "India, 2011 Census districts",
+      "units": "Definitions, methods, diagnostics and supplementary tables",
+      "manual": "Open the article and use the mmc1.pdf link in Supplementary Material."
+    },
+    {
+      "id": "census_pca",
+      "title": "2011 Primary Census Abstract state and district workbook",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "landing": "https://censusindia.mha.gov.in/nada/index.php/catalog/6191",
+      "category": "census",
+      "filename": "DDW_PCA0000_2011_Indiastatedist.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/6191/download/9268/DDW_PCA0000_2011_Indiastatedist.xlsx",
+        "https://censusindia.gov.in/nada/index.php/catalog/6191/download/9268/DDW_PCA0000_2011_Indiastatedist.xlsx"
+      ],
+      "years": [
+        2011
+      ],
+      "coverage": "India, 2011 Census boundaries",
+      "units": "Persons and households",
+      "manual": "Open the Census catalog entry and click Download for the named workbook."
+    },
+    {
+      "id": "census_area",
+      "title": "2011 A-01 population, area and density",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "landing": "https://censusindia.mha.gov.in/nada/index.php/catalog/42526",
+      "category": "census",
+      "filename": "A-1_NO_OF_VILLAGES_TOWNS_HOUSEHOLDS_POPULATION_AND_AREA.xlsx",
+      "format": "xlsx",
+      "urls": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/42526/download/46152/A-1_NO_OF_VILLAGES_TOWNS_HOUSEHOLDS_POPULATION_AND_AREA.xlsx",
+        "https://censusindia.gov.in/nada/index.php/catalog/42526/download/46152/A-1_NO_OF_VILLAGES_TOWNS_HOUSEHOLDS_POPULATION_AND_AREA.xlsx"
+      ],
+      "years": [
+        2011
+      ],
+      "coverage": "India, 2011 Census boundaries",
+      "units": "Persons, households, km² and persons/km²",
+      "manual": "Open the Census catalog entry and click Download for the named workbook."
+    },
+    {
+      "id": "population_projections",
+      "title": "Technical Group population projections 2011–2036",
+      "publisher": "MoHFW / National Commission on Population",
+      "landing": "https://www.india.gov.in/category/justice-law-grievances/subcategory/institutions-organizations/details/population-projections-for-india-and-states-2011-2036",
+      "category": "census",
+      "filename": "population_projections_2011_2036.pdf",
+      "format": "pdf",
+      "urls": [
+        "https://www.mohfw.gov.in/sites/default/files/Population%20Projection%20Report%202011-2036%20-%20upload_compressed_0.pdf",
+        "https://main.mohfw.gov.in/sites/default/files/Population%20Projection%20Report%202011-2036%20-%20upload_compressed_0.pdf",
+        "https://nhm.gov.in/New_Updates_2018/Report_Population_Projection_2019.pdf"
+      ],
+      "years": [],
+      "coverage": "India and states/UTs",
+      "units": "Projected counts; tables have specific units and dates",
+      "manual": "Open the National Portal entry and follow the Technical Group report link."
+    },
+    {
+      "id": "district_boundaries_2021",
+      "title": "geoBoundaries India gbOpen ADM2 2021",
+      "publisher": "geoBoundaries / William & Mary geoLab",
+      "landing": "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/",
+      "category": "boundaries",
+      "filename": "geoBoundaries-IND-ADM2.geojson",
+      "format": "geojson",
+      "urls": [
+        "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson"
+      ],
+      "years": [
+        2021
+      ],
+      "coverage": "India ADM2 polygons",
+      "units": "Geographic coordinates"
+    },
+    {
+      "id": "lgd_district_codes",
+      "title": "Local Government Directory district codes",
+      "publisher": "Ministry of Panchayati Raj",
+      "landing": "https://data.gov.in/resource/local-government-directory-lgd-districts",
+      "category": "boundaries",
+      "filename": "lgd_districts.csv",
+      "format": "csv",
+      "urls": [],
+      "years": [],
+      "coverage": "Current administrative districts",
+      "units": "Administrative codes",
+      "manual": "Use the OGD Districts CSV export or LGD’s official district directory export and record its as-of date."
+    }
+  ]
+}

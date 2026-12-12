@@ -1,0 +1,9 @@
+outputs: private_outputs/day3
+baseline_manifest: private_outputs/day2/run_manifest.json
+history_rules: configs/historical_crosswalk_rules.yaml
+priority_year: 2016
+nearest_neighbours: 4
+coverage_approval: null
+scope_approval: null
+comparison_approval: null
+exposure_approval: null

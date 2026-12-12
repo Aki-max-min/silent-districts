@@ -1,0 +1,28 @@
+state_aliases:
+  Andrha Pradesh: Andhra Pradesh
+  Himanchal Pradesh: Himachal Pradesh
+  NCT of Delhi: Delhi
+  Dadra and Nagar Haveli: Dadra & Nagar Haveli
+  Andaman and Nicobar Islands: Andaman & Nicobar Islands
+  A & N Islands: Andaman & Nicobar Islands
+  D & N Haveli: Dadra & Nagar Haveli
+  Delhi UT: Delhi
+  Telangana: Andhra Pradesh
+fuzzy_review_minimum: 75
+iips_aliases:
+  - {state: Himanchal Pradesh, label: Lahaul & Spiti, district_id: "02-025", evidence: "https://censusindia.gov.in/nada/index.php/catalog/479/download/1564/DH_2011_0203_PART_B_DCHB_LAHUL_SPITI.pdf#page=55"}
+  - {state: Punjab, label: Taran Taran, district_id: "03-050", evidence: "Census 2011 PCA district 050 Tarn Taran and IIPS Punjab list on p. 2"}
+  - {state: NCT Of Delhi, label: North District, district_id: "07-091", evidence: "Census 2011 PCA district 091 North and IIPS Delhi district list on p. 3"}
+  - {state: Sikkim, label: North, district_id: "11-241", evidence: "Census 2011 PCA district 241 North District and IIPS Sikkim list on p. 5"}
+  - {state: Madhya Pradesh, label: West Nimar (Khargone), district_id: "23-440", evidence: "Census 2011 PCA explicitly lists Khargone (West Nimar), district 440"}
+  - {state: Madhya Pradesh, label: East Nimar(Khandwa), district_id: "23-466", evidence: "Census 2011 PCA explicitly lists Khandwa (East Nimar), district 466"}
+police_overrides:
+  - {year: 2014, row: 869, state: Chandigarh, label: Chandigarh, district_id: "04-055", relationship: one_to_one, evidence: "https://censusindia.gov.in/nada/index.php/catalog/325/download/950/DH_2011_0401_PART_B_DCHB_CHANDIGARH.pdf#page=21"}
+  - {year: 2015, row: 883, state: Chandigarh, label: Chandigarh, district_id: "04-055", relationship: one_to_one, evidence: "https://censusindia.gov.in/nada/index.php/catalog/325/download/950/DH_2011_0401_PART_B_DCHB_CHANDIGARH.pdf#page=21"}
+  - {year: 2016, row: 885, state: Chandigarh, label: Chandigarh, district_id: "04-055", relationship: one_to_one, evidence: "https://censusindia.gov.in/nada/index.php/catalog/325/download/950/DH_2011_0401_PART_B_DCHB_CHANDIGARH.pdf#page=21"}
+  - {year: 2014, row: 904, state: Lakshadweep, label: Lakshadweep, district_id: "31-587", relationship: one_to_one, evidence: "https://www.dcmsme.gov.in/old/dips/Lakshadweep%20Profile.pdf#page=5"}
+  - {year: 2015, row: 918, state: Lakshadweep, label: Lakshadweep, district_id: "31-587", relationship: one_to_one, evidence: "https://www.dcmsme.gov.in/old/dips/Lakshadweep%20Profile.pdf#page=5"}
+  - {year: 2016, row: 920, state: Lakshadweep, label: Lakshadweep, district_id: "31-587", relationship: one_to_one, evidence: "https://www.dcmsme.gov.in/old/dips/Lakshadweep%20Profile.pdf#page=5"}
+  - {year: 2014, row: 873, state: "D&N Haveli", label: "D&N Haveli", district_id: "26-496", relationship: one_to_one, evidence: "https://www.mha.gov.in/web/sites/default/files/AnnualReport_14_15.pdf#page=121"}
+  - {year: 2015, row: 887, state: "D&N Haveli", label: "D&N Haveli", district_id: "26-496", relationship: one_to_one, evidence: "https://www.mha.gov.in/web/sites/default/files/AnnualReport_14_15.pdf#page=121"}
+  - {year: 2016, row: 889, state: "D&N Haveli", label: "D&N Haveli", district_id: "26-496", relationship: one_to_one, evidence: "https://www.mha.gov.in/web/sites/default/files/AnnualReport_14_15.pdf#page=121"}

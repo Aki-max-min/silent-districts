@@ -1,0 +1,16 @@
+report_dir: private_outputs/day2
+expected_districts: 640
+historical_years: [2014, 2015, 2016]
+windows: [[2015], [2016], [2015, 2016], [2014, 2015, 2016]]
+sources:
+  iips: data/raw/literature/District_level_estimates_of_IPV_in_India_2015-16.pdf
+  census: data/raw/census/DDW_PCA0000_2011_Indiastatedist.xlsx
+  area: data/raw/census/A-1_NO_OF_VILLAGES_TOWNS_HOUSEHOLDS_POPULATION_AND_AREA.xlsx
+  boundary: data/raw/boundaries/2011_Dist.shp
+  ncrb: data/raw/ncrb/ncrb_crimes_against_women_{year}.xlsx
+# Positions are assertions against the identified text headers, in Excel numbering.
+ncrb_columns: {2014: 30, 2015: 30, 2016: 10, 2017: 9, 2018: 9, 2019: 9, 2020: 9, 2021: 9, 2022: 9}
+published_national: {2014: 122877, 2015: 113403, 2016: 110378, 2017: 104551, 2018: 103272, 2019: 124934, 2020: 111549, 2021: 136234, 2022: 140019}
+published_national_source: https://mha.gov.in/MHA1/Par2017/pdfs/par2024-pdfs/LS06022024/483.pdf#page=7
+denominator_vintage: 2011
+case_rate_scale: 100000
