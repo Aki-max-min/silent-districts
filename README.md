@@ -57,3 +57,13 @@ This is research in progress. Day 3 verifies the Day 2 baseline and writes priva
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 scripts/run_day3.py --offline
 ```
+
+## Run Day 4
+
+Day 4 adds a historical state feasibility pathway, independent source checks and synthetic statistical and spatial demonstrations. Real comparative analysis and modelling require a joint written release. See the [reproduction guide](docs/reproduction_guide.md) and [scientific gate](docs/scientific_gate.md).
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts/run_day4.py --validate-only
+.\.venv\Scripts\python.exe -X utf8 scripts/run_day4.py --offline
+.\.venv\Scripts\python.exe -X utf8 scripts/run_day4.py --synthetic
+```

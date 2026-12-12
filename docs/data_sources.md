@@ -104,3 +104,8 @@ The downloaded November 2019 Technical Group report covers 2011–2036 in aggreg
 | Household wealth | NFHS uses wealth quintiles. An appropriate comparable district aggregate is **Not yet verified** as an input. |
 | Women's employment | Female worker counts verified in Census 2011 PCA. NFHS-5 women’s work in the state module uses a different definition. |
 | Police access and women's police stations | BPR&D publishes state/UT counts. A compatible public historical national district panel or access measure is **Not yet verified**. [BPR&D 2015](https://bprd.mha.gov.in/uploads/dopo/dopo2015.pdf#page=154) |
+## Day 4 state feasibility sources
+
+- IIPS and ICF, NFHS-4 [national report Table 16.13](https://dhsprogram.com/pubs/pdf/FR339/FR339.pdf#page=623) and [state final reports](https://dhsprogram.com/publications/publication-FR338-DHS-Final-Reports.cfm). State report tables identify the current or most recent husband and give published past-year point estimates where available. Check exact recall, domain and availability of uncertainty separately.
+- NCRB, [Crime in India 2016 Table 3A.1](https://www.ncrb.mha.gov.in/uploads/nationalcrimerecordsbureau/custom/1683016839Table3A1.pdf), provides rounded midyear all-age female exposure under Census 2001-based RGI projections. Section 498A counts come from the crime-head table.
+- Technical Group on Population Projections, [Population Projections for India and States 2011–2036, Table 11](https://nhm.gov.in/New_Updates_2018/Report_Population_Projection_2019.pdf#page=86). Projections by sex refer to 1 July and are printed in thousands. Preserve geographic and denominator vintages, including separately documented historical aggregates.

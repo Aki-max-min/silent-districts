@@ -1,0 +1,15 @@
+outputs: private_outputs/day4
+baseline: private_outputs/day3/run_manifest.json
+seed: 2026
+permutations: 499
+state_reports: data/raw/nfhs4/state_reports
+sources:
+  survey: data/raw/nfhs/FR339.pdf
+  ncrb_2014_2015: data/raw/ncrb/ncrb_state_cruelty_2001_2015.xls
+  ncrb_2016: data/raw/ncrb/ncrb_2016_table_3a2.pdf
+  ncrb_exposure: data/raw/ncrb/ncrb_2016_table_3a1.pdf
+  projection: data/raw/census/population_projections_2011_2036.pdf
+  census: data/interim/census/district_master_2011.csv
+  geometry: data/interim/boundaries/district_boundaries_2011_clean.gpkg
+  district_panel: private_outputs/day3/datasets/district_year_panel_2014_2016.parquet
+  district_crosswalk: private_outputs/day3/audits/ncrb_crosswalk_reviewed.csv

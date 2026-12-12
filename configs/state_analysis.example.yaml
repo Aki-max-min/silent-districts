@@ -1,0 +1,12 @@
+# Synthetic schema illustration. This file cannot approve research.
+synthetic: true
+geographic_scope: fictional_states
+survey_indicator: synthetic_past_year
+survey_recall_period: past_12_months
+police_window: synthetic_year
+exposure_definition: hypothetical_female_residents
+uncertainty_method: synthetic_sensitivity
+researcher_1_approval: null
+researcher_2_approval: null
+supervisor_approval: null
+approval_evidence: null
